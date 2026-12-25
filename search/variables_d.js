@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['tail_0',['tail',['../structList.html#abceaaefbca0a54331abe45fd7df77263',1,'List']]],
-  ['trotation_1',['trotation',['../structSpriteObject.html#a5da2ef686423fa4bcc6f39c2416e0039',1,'SpriteObject']]],
-  ['tscale_2',['tscale',['../structSpriteObject.html#a9fac583aa7e114c134394f42e81e4253',1,'SpriteObject']]],
-  ['tx_3',['tx',['../structSpriteObject.html#a53ba73970f94c3b60071771a6a2e26ab',1,'SpriteObject']]]
+  ['registered_0',['registered',['../structStateMachine.html#a32f2643fcbe23cdff8e2da2214c6404a',1,'StateMachine']]],
+  ['remaining_1',['remaining',['../structRewardTypeData.html#a8f742a514df155060c3a2cc0457680a9',1,'RewardTypeData']]],
+  ['roll_5fnew_2',['roll_new',['../structItemFuncs.html#aff016d1f06bb606764548ecc34275c9f',1,'ItemFuncs']]],
+  ['rotation_3',['rotation',['../structSpriteObject.html#a512a0f0a39ad91987d003f5f8e7f86ae',1,'SpriteObject']]]
 ];

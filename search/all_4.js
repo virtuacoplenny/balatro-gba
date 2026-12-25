@@ -1,7 +1,7 @@
 var searchData=
 [
   ['active_5fupdate_0',['active_update',['../structStateMachine.html#aeb77f1f4212a2c38b9f2015523c79a2f',1,'StateMachine']]],
-  ['add_5fto_5fheld_5fjokers_1',['add_to_held_jokers',['../shop_8c.html#ac82b47e74d74dd23acea53ecf19a1e4d',1,'shop.c']]],
+  ['add_5fskip_5ftag_1',['add_skip_tag',['../skip__tag_8h.html#abe2c209576b28d212c77730c5ae1c2b0',1,'add_skip_tag(SkipTag **blind_tag):&#160;skip_tag.c'],['../skip__tag_8c.html#abe2c209576b28d212c77730c5ae1c2b0',1,'add_skip_tag(SkipTag **blind_tag):&#160;skip_tag.c']]],
   ['aff_2',['aff',['../structSprite.html#a2cb045818544027034fbf51906cbe47e',1,'Sprite']]],
   ['affine_5fbackground_2eh_3',['affine_background.h',['../affine__background_8h.html',1,'']]],
   ['affine_5fbackground_5fchange_5fbackground_4',['affine_background_change_background',['../affine__background_8h.html#aa6cd0433282441f6df3317b595fef90a',1,'affine_background.c']]],
@@ -17,11 +17,13 @@ var searchData=
   ['affine_5fbg_5fpal_5flen_14',['AFFINE_BG_PAL_LEN',['../affine__background_8h.html#abf2b02be405747d46c04fe0d1d29a9f4',1,'affine_background.h']]],
   ['affine_5fbg_5fpb_15',['AFFINE_BG_PB',['../affine__background_8h.html#af2d7cb69277acd5f39d8a48cb1313301',1,'affine_background.h']]],
   ['affinebackgroundid_16',['AffineBackgroundID',['../affine__background_8h.html#a7be0cf280b30b6df358b84c785a35e64',1,'affine_background.h']]],
-  ['and_20won_20t_20compile_17',['1. When I run &lt;tt&gt;make&lt;/tt&gt; it errors out and won&apos;t compile!',['../index.html#autotoc_md19',1,'']]],
-  ['art_18',['Art',['../index.html#autotoc_md2',1,'']]],
-  ['audio_5fparam_5fupdate_19',['audio_param_update',['../audio__utils_8c.html#af8f10383ee9bbeff6ed044e16c7374e9',1,'audio_utils.c']]],
-  ['audio_5futils_2ec_20',['audio_utils.c',['../audio__utils_8c.html',1,'']]],
-  ['audio_5futils_2eh_21',['audio_utils.h',['../audio__utils_8h.html',1,'']]],
-  ['audioparam_22',['AudioParam',['../structAudioParam.html',1,'']]],
-  ['audioparamreq_23',['AudioParamReq',['../structAudioParamReq.html',1,'']]]
+  ['and_20won_20t_20compile_17',['1. When I run &lt;span class=&quot;tt&quot;&gt;make&lt;/span&gt; it errors out and won&apos;t compile!',['../index.html#autotoc_md27',1,'']]],
+  ['apply_5fblind_5fcolors_18',['apply_blind_colors',['../blind_8h.html#a33aca14af98233e87839aec461812517',1,'apply_blind_colors(enum BlindType type):&#160;blind.c'],['../blind_8c.html#a33aca14af98233e87839aec461812517',1,'apply_blind_colors(enum BlindType type):&#160;blind.c']]],
+  ['apply_5fblind_5ftiles_19',['apply_blind_tiles',['../blind_8h.html#aa5f8c65cb39db0e3b3896f8c63fa6931',1,'apply_blind_tiles(enum BlindType type, int tile_index):&#160;blind.c'],['../blind_8c.html#aa5f8c65cb39db0e3b3896f8c63fa6931',1,'apply_blind_tiles(enum BlindType type, int tile_index):&#160;blind.c']]],
+  ['art_20',['Art',['../index.html#autotoc_md3',1,'']]],
+  ['audio_5fparam_5fupdate_21',['audio_param_update',['../audio__utils_8c.html#af8f10383ee9bbeff6ed044e16c7374e9',1,'audio_utils.c']]],
+  ['audio_5futils_2ec_22',['audio_utils.c',['../audio__utils_8c.html',1,'']]],
+  ['audio_5futils_2eh_23',['audio_utils.h',['../audio__utils_8h.html',1,'']]],
+  ['audioparam_24',['AudioParam',['../structAudioParam.html',1,'']]],
+  ['audioparamreq_25',['AudioParamReq',['../structAudioParamReq.html',1,'']]]
 ];
